@@ -1,4 +1,4 @@
-\# TEPc
+# TEPc
 
 
 
@@ -6,43 +6,42 @@ My journey of learning CUDA with C++.
 
 
 
-\## Goal
-
+## Goal
 
 
 Learn GPU programming with CUDA and apply it to graphics and rendering.
 
 
 
-\## Topics
+## Topics
 
 
 
-\- CUDA C++
+- CUDA C++
 
-\- GPU programming
+- GPU programming
 
-\- Parallel computing
+- Parallel computing
 
-\- CUDA memory
+- CUDA memory
 
-\- Performance optimization
+- Performance optimization
 
-\- Ray tracing
+- Ray tracing
 
-\- GPU rendering
-
-
-
-\## Hardware
+- GPU rendering
 
 
 
-\- NVIDIA RTX 3050 Laptop GPU
+## Hardware
 
 
 
-\## Projects
+- NVIDIA RTX 3050 Laptop GPU
+
+
+
+## Projects
 
 
 
